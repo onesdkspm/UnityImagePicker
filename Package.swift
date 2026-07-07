@@ -12,7 +12,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/onesdkspm/UnityBridge.git", from: "2.0.0"),
-        .package(url: "https://github.com/onesdkspm/BTImagePicker.git", branch: "develop"),
+        .package(url: "https://github.com/onesdkspm/BTImagePicker.git", from: "2.0.2"),
         .package(url: "https://github.com/onesdkspm/BTSDKUIKitCore.git", from: "1.0.0"),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "UnityImagePicker",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityImagePicker/1.2.1-dev-1474862/UnityImagePicker.xcframework.zip",
-            checksum: "b7e67a1fcfbd69923a82a30816ceeba445465565b0f337b2203b8a9e96fecd7f"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityImagePicker/1.2.1-dev-1480221/UnityImagePicker.xcframework.zip",
+            checksum: "f4a6a0ea9754821b8ae0cc59e7038a918cbde36393854c3fbe0adc7abc58ba23"
         )
     ]
 )
