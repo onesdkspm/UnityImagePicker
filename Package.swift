@@ -36,8 +36,8 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "UnityImagePicker",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityImagePicker/1.2.1-dev-1480221/UnityImagePicker.xcframework.zip",
-            checksum: "f4a6a0ea9754821b8ae0cc59e7038a918cbde36393854c3fbe0adc7abc58ba23"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityImagePicker/2.0.2-dev-1480313/UnityImagePicker.xcframework.zip",
+            checksum: "2854e4440a96c96d6e50efe8730d08b1a36bbc6dfef966b006778cc573ec053a"
         )
     ]
 )
