@@ -12,7 +12,8 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/onesdkspm/UnityBridge.git", from: "2.0.0"),
-        .package(url: "https://github.com/onesdkspm/BTImagePicker.git", from: "2.0.0"),
+        .package(url: "https://github.com/onesdkspm/BTImagePicker.git", from: "2.0.2"),
+        .package(url: "https://github.com/onesdkspm/BTSDKUIKitCore.git", from: "1.0.0"),
     ],
     targets: [
         // ========== Wrapper Target（统一管理系统依赖）==========
@@ -22,6 +23,7 @@ let package = Package(
                 .byName(name: "UnityImagePicker"),
                 .product(name: "UnityBridge", package: "UnityBridge"),
                 .product(name: "BTImagePicker", package: "BTImagePicker"),
+                .product(name: "BTSDKUIKitCore", package: "BTSDKUIKitCore"),
             ],
             path: "UnityImagePickerWrapper",
             linkerSettings: [
@@ -34,8 +36,8 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "UnityImagePicker",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityImagePicker/2.0.0/UnityImagePicker.xcframework.zip",
-            checksum: "c22e29f75e560f2512b35f557d2086d3b5a0557956b5ab04fbdeca94d5472af0"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityImagePicker/2.0.2/UnityImagePicker.xcframework.zip",
+            checksum: "4be315916bfc33cad3b3181846cef65830f5d6d53d59f966f9ea1068a4582c89"
         )
     ]
 )
